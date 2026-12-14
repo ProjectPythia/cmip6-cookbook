@@ -717,15 +717,17 @@ dl.xr-attrs {
   filter: none;
   stroke-width: 0;
 }
-</style><pre class='xr-text-repr-fallback'>&lt;xarray.Dataset&gt; Size: 58kB
-Dimensions:        (year: 250, experiment_id: 2, source_id: 7)
+</style><pre class='xr-text-repr-fallback'>&lt;xarray.Dataset&gt; Size: 114kB
+Dimensions:        (source_id: 7, experiment_id: 2, year: 250)
 Coordinates:
-  * year           (year) float64 2kB 0.0 1.0 2.0 3.0 ... 247.0 248.0 249.0
-  * experiment_id  (experiment_id) &lt;U12 96B &#x27;piControl&#x27; &#x27;abrupt-2xCO2&#x27;
   * source_id      (source_id) &lt;U12 336B &#x27;CESM2&#x27; &#x27;GISS-E2-1-G&#x27; ... &#x27;MRI-ESM2-0&#x27;
+  * experiment_id  (experiment_id) &lt;U12 96B &#x27;piControl&#x27; &#x27;abrupt-2xCO2&#x27;
+  * year           (year) float64 2kB 0.0 1.0 2.0 3.0 ... 247.0 248.0 249.0
 Data variables:
-    tas            (source_id, experiment_id, year) float64 28kB 0.06312 ... nan
-    imbalance      (source_id, experiment_id, year) float64 28kB -0.04953 ......
+    rsut           (source_id, experiment_id, year) float64 28kB 99.36 ... nan
+    tas            (source_id, experiment_id, year) float64 28kB 287.0 ... nan
+    rsdt           (source_id, experiment_id, year) float64 28kB 340.3 ... nan
+    rlut           (source_id, experiment_id, year) float64 28kB 240.2 ... nan
 Attributes: (12/55)
     Conventions:            CF-1.7 CMIP-6.2
     activity_id:            CMIP
@@ -739,68 +741,128 @@ Attributes: (12/55)
     type:                   double
     units:                  degrees_north
     valid_max:              90.0
-    valid_min:              -90.0</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-240e908b-93e6-432d-8f3a-d399507681f7' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-240e908b-93e6-432d-8f3a-d399507681f7' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>year</span>: 250</li><li><span class='xr-has-index'>experiment_id</span>: 2</li><li><span class='xr-has-index'>source_id</span>: 7</li></ul></div></li><li class='xr-section-item'><input id='section-fcc4885d-acb5-4f39-af1b-b84743f70e0a' class='xr-section-summary-in' type='checkbox' checked /><label for='section-fcc4885d-acb5-4f39-af1b-b84743f70e0a' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(3)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-69370690-7c3e-4b3a-824a-bdebf214f062' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-69370690-7c3e-4b3a-824a-bdebf214f062' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-15eaac3d-44f2-40e4-91cd-7e8137e0c9d5' class='xr-all-data-in' type='checkbox'><label for='data-all-15eaac3d-44f2-40e4-91cd-7e8137e0c9d5' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>year</span></div><div class='xr-var-dims'>(year)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>0.0 1.0 2.0 ... 247.0 248.0 249.0</div><input id='attrs-e3f75045-4efd-4153-b0f9-907157ab2956' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-e3f75045-4efd-4153-b0f9-907157ab2956' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-9f59e556-dbb6-4257-88ba-b5c5b8977e7f' class='xr-var-data-in' type='checkbox'><label for='data-9f59e556-dbb6-4257-88ba-b5c5b8977e7f' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>axis</span></dt><dd>T</dd><dt><span>bounds</span></dt><dd>time_bnds</dd><dt><span>standard_name</span></dt><dd>time</dd><dt><span>title</span></dt><dd>time</dd><dt><span>type</span></dt><dd>double</dd></dl></div><div class='xr-var-data'><pre>array([  0.,   1.,   2., ..., 247., 248., 249.], shape=(250,))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>experiment_id</span></div><div class='xr-var-dims'>(experiment_id)</div><div class='xr-var-dtype'>&lt;U12</div><div class='xr-var-preview xr-preview'>&#x27;piControl&#x27; &#x27;abrupt-2xCO2&#x27;</div><input id='attrs-b4b94f04-c0df-4a0f-950d-177db23ed2df' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-b4b94f04-c0df-4a0f-950d-177db23ed2df' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-b158fe09-5288-43c5-8152-3b98a12acd19' class='xr-var-data-in' type='checkbox'><label for='data-b158fe09-5288-43c5-8152-3b98a12acd19' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([&#x27;piControl&#x27;, &#x27;abrupt-2xCO2&#x27;], dtype=&#x27;&lt;U12&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>source_id</span></div><div class='xr-var-dims'>(source_id)</div><div class='xr-var-dtype'>&lt;U12</div><div class='xr-var-preview xr-preview'>&#x27;CESM2&#x27; ... &#x27;MRI-ESM2-0&#x27;</div><input id='attrs-7ef05f68-4a62-4b33-a5ae-177607dc1d49' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-7ef05f68-4a62-4b33-a5ae-177607dc1d49' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-308c95e7-1475-44ce-93d1-c7ff36632b22' class='xr-var-data-in' type='checkbox'><label for='data-308c95e7-1475-44ce-93d1-c7ff36632b22' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([&#x27;CESM2&#x27;, &#x27;GISS-E2-1-G&#x27;, &#x27;GISS-E2-1-H&#x27;, &#x27;GISS-E2-2-G&#x27;, &#x27;IPSL-CM6A-LR&#x27;,
-       &#x27;MIROC6&#x27;, &#x27;MRI-ESM2-0&#x27;], dtype=&#x27;&lt;U12&#x27;)</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-737c404b-fdb9-4680-9a56-ee3fe7ed731f' class='xr-section-summary-in' type='checkbox' checked /><label for='section-737c404b-fdb9-4680-9a56-ee3fe7ed731f' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(2)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-dab33e48-9428-4b0c-a547-589d1f1d02d2' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-dab33e48-9428-4b0c-a547-589d1f1d02d2' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-92b22633-073b-425b-af75-0484776c14f4' class='xr-all-data-in' type='checkbox'><label for='data-all-92b22633-073b-425b-af75-0484776c14f4' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>tas</span></div><div class='xr-var-dims'>(source_id, experiment_id, year)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>0.06312 0.1446 0.06249 ... nan nan</div><input id='attrs-fb1a96ea-fea0-4b4f-84c0-6e484da3c18f' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-fb1a96ea-fea0-4b4f-84c0-6e484da3c18f' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-7796f866-6b44-435c-8e0f-022b1ece6bb0' class='xr-var-data-in' type='checkbox'><label for='data-7796f866-6b44-435c-8e0f-022b1ece6bb0' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>cell_measures</span></dt><dd>area: areacella</dd><dt><span>cell_methods</span></dt><dd>area: time: mean</dd><dt><span>comment</span></dt><dd>near-surface (usually, 2 meter) air temperature</dd><dt><span>description</span></dt><dd>near-surface (usually, 2 meter) air temperature</dd><dt><span>frequency</span></dt><dd>mon</dd><dt><span>id</span></dt><dd>tas</dd><dt><span>long_name</span></dt><dd>Global Mean Surface Temp Anom</dd><dt><span>mipTable</span></dt><dd>Amon</dd><dt><span>out_name</span></dt><dd>tas</dd><dt><span>prov</span></dt><dd>Amon ((isd.003))</dd><dt><span>realm</span></dt><dd>atmos</dd><dt><span>time</span></dt><dd>time</dd><dt><span>time_label</span></dt><dd>time-mean</dd><dt><span>time_title</span></dt><dd>Temporal mean</dd><dt><span>variable_id</span></dt><dd>tas</dd><dt><span>axis</span></dt><dd>Y</dd><dt><span>bounds</span></dt><dd>lat_bnds</dd><dt><span>valid_max</span></dt><dd>90.0</dd><dt><span>valid_min</span></dt><dd>-90.0</dd><dt><span>units</span></dt><dd>K</dd></dl></div><div class='xr-var-data'><pre>array([[[ 0.06312165,  0.14458142,  0.06249077, ...,         nan,
-                 nan,         nan],
-        [ 0.55819223,  0.81745784,  1.09535866, ...,         nan,
-                 nan,         nan]],
+    valid_min:              -90.0</pre><div class='xr-wrap' style='display:none'><div class='xr-header'><div class='xr-obj-type'>xarray.Dataset</div></div><ul class='xr-sections'><li class='xr-section-item'><input id='section-ceca49ee-c6c1-44dc-ab55-fe1dce0e8284' class='xr-section-summary-in' type='checkbox' disabled /><label for='section-ceca49ee-c6c1-44dc-ab55-fe1dce0e8284' class='xr-section-summary'>Dimensions:</label><div class='xr-section-inline-details'><ul class='xr-dim-list'><li><span class='xr-has-index'>source_id</span>: 7</li><li><span class='xr-has-index'>experiment_id</span>: 2</li><li><span class='xr-has-index'>year</span>: 250</li></ul></div></li><li class='xr-section-item'><input id='section-905626e0-028f-4620-94e0-297e93f98be6' class='xr-section-summary-in' type='checkbox' checked /><label for='section-905626e0-028f-4620-94e0-297e93f98be6' class='xr-section-summary' title='Expand/collapse section'>Coordinates: <span>(3)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-8c3f76a6-7e20-4a80-b885-0a5202873c32' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-8c3f76a6-7e20-4a80-b885-0a5202873c32' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-f48fc66d-3ee7-4479-9328-f13578e5adeb' class='xr-all-data-in' type='checkbox'><label for='data-all-f48fc66d-3ee7-4479-9328-f13578e5adeb' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>source_id</span></div><div class='xr-var-dims'>(source_id)</div><div class='xr-var-dtype'>&lt;U12</div><div class='xr-var-preview xr-preview'>&#x27;CESM2&#x27; ... &#x27;MRI-ESM2-0&#x27;</div><input id='attrs-11ca8b5b-912f-476f-9746-a170a87a90d6' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-11ca8b5b-912f-476f-9746-a170a87a90d6' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-8a08e514-4c84-44c6-8eeb-f47d174ee34e' class='xr-var-data-in' type='checkbox'><label for='data-8a08e514-4c84-44c6-8eeb-f47d174ee34e' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([&#x27;CESM2&#x27;, &#x27;GISS-E2-1-G&#x27;, &#x27;GISS-E2-1-H&#x27;, &#x27;GISS-E2-2-G&#x27;, &#x27;IPSL-CM6A-LR&#x27;,
+       &#x27;MIROC6&#x27;, &#x27;MRI-ESM2-0&#x27;], dtype=&#x27;&lt;U12&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>experiment_id</span></div><div class='xr-var-dims'>(experiment_id)</div><div class='xr-var-dtype'>&lt;U12</div><div class='xr-var-preview xr-preview'>&#x27;piControl&#x27; &#x27;abrupt-2xCO2&#x27;</div><input id='attrs-618cadef-be6c-4f0c-b7b5-f19a4acab11c' class='xr-var-attrs-in' type='checkbox' disabled><label for='attrs-618cadef-be6c-4f0c-b7b5-f19a4acab11c' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-c4e76075-7c7c-4066-a308-2ce4fb54d978' class='xr-var-data-in' type='checkbox'><label for='data-c4e76075-7c7c-4066-a308-2ce4fb54d978' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'></dl></div><div class='xr-var-data'><pre>array([&#x27;piControl&#x27;, &#x27;abrupt-2xCO2&#x27;], dtype=&#x27;&lt;U12&#x27;)</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span class='xr-has-index'>year</span></div><div class='xr-var-dims'>(year)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>0.0 1.0 2.0 ... 247.0 248.0 249.0</div><input id='attrs-8df99071-ebe0-443b-830f-16e3e405c65d' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-8df99071-ebe0-443b-830f-16e3e405c65d' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-649508d5-d4e6-427c-ba6c-d15ca6e0326a' class='xr-var-data-in' type='checkbox'><label for='data-649508d5-d4e6-427c-ba6c-d15ca6e0326a' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>axis</span></dt><dd>T</dd><dt><span>bounds</span></dt><dd>time_bnds</dd><dt><span>standard_name</span></dt><dd>time</dd><dt><span>title</span></dt><dd>time</dd><dt><span>type</span></dt><dd>double</dd></dl></div><div class='xr-var-data'><pre>array([  0.,   1.,   2., ..., 247., 248., 249.], shape=(250,))</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-2edeade9-071b-4c25-a3f9-28338ce1ee32' class='xr-section-summary-in' type='checkbox' checked /><label for='section-2edeade9-071b-4c25-a3f9-28338ce1ee32' class='xr-section-summary' title='Expand/collapse section'>Data variables: <span>(4)</span></label><div class='xr-section-inline-details xr-has-toggle-all'></div><input id='attrs-all-c0ae1978-0849-43db-a353-c13e95378db4' class='xr-all-attrs-in' type='checkbox'><label for='attrs-all-c0ae1978-0849-43db-a353-c13e95378db4' title='Show/Hide all attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-all-b0d11e75-3f83-46e6-b028-fd6acba7dd6a' class='xr-all-data-in' type='checkbox'><label for='data-all-b0d11e75-3f83-46e6-b028-fd6acba7dd6a' title='Show/Hide all data reprs'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-section-details'><ul class='xr-var-list'><li class='xr-var-item'><div class='xr-var-name'><span>rsut</span></div><div class='xr-var-dims'>(source_id, experiment_id, year)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>99.36 99.8 98.94 ... nan nan nan</div><input id='attrs-e09f9a5b-0dbd-4c69-97e3-4c2d0d0903af' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-e09f9a5b-0dbd-4c69-97e3-4c2d0d0903af' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-c620d5fe-5b86-47f3-8770-20e569105f5f' class='xr-var-data-in' type='checkbox'><label for='data-c620d5fe-5b86-47f3-8770-20e569105f5f' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>cell_measures</span></dt><dd>area: areacella</dd><dt><span>cell_methods</span></dt><dd>area: time: mean</dd><dt><span>comment</span></dt><dd>at the top of the atmosphere</dd><dt><span>description</span></dt><dd>at the top of the atmosphere</dd><dt><span>frequency</span></dt><dd>mon</dd><dt><span>id</span></dt><dd>rsut</dd><dt><span>long_name</span></dt><dd>TOA Outgoing Shortwave Radiation</dd><dt><span>mipTable</span></dt><dd>Amon</dd><dt><span>out_name</span></dt><dd>rsut</dd><dt><span>positive</span></dt><dd>up</dd><dt><span>prov</span></dt><dd>Amon ((isd.003))</dd><dt><span>realm</span></dt><dd>atmos</dd><dt><span>time</span></dt><dd>time</dd><dt><span>time_label</span></dt><dd>time-mean</dd><dt><span>time_title</span></dt><dd>Temporal mean</dd><dt><span>variable_id</span></dt><dd>rsut</dd><dt><span>axis</span></dt><dd>Y</dd><dt><span>bounds</span></dt><dd>lat_bnds</dd><dt><span>valid_max</span></dt><dd>90.0</dd><dt><span>valid_min</span></dt><dd>-90.0</dd></dl></div><div class='xr-var-data'><pre>array([[[ 99.36393586,  99.80283632,  98.94191234, ...,          nan,
+                  nan,          nan],
+        [ 97.82037343,  97.79000894,  97.01762283, ...,          nan,
+                  nan,          nan]],
 
-       [[ 0.02001347,  0.00559697,  0.01366791, ...,         nan,
-                 nan,         nan],
-        [ 0.56209054,  0.72870342,  1.00904565, ...,         nan,
-                 nan,         nan]],
+       [[101.4390611 , 101.56296953, 101.4972957 , ...,          nan,
+                  nan,          nan],
+        [101.0366182 , 101.00232906, 100.84826946, ...,          nan,
+                  nan,          nan]],
 
-       [[-0.04873387,  0.07247968,  0.07979664, ...,         nan,
-                 nan,         nan],
-        [ 0.54441231,  0.96414749,  1.21208022, ...,         nan,
-                 nan,         nan]],
-
-       ...,
-
-       [[ 0.19686381,  0.21245829,  0.13900248, ...,         nan,
-                 nan,         nan],
-        [ 0.69655863,  1.27962748,  1.46618144, ...,         nan,
-                 nan,         nan]],
-
-       [[-0.03490859,  0.10057523,  0.12656646, ...,  0.10152306,
-          0.01966124,  0.12999935],
-        [ 0.46719446,  0.73404254,  0.96515788, ...,  2.21891955,
-          1.99650302,  1.83362038]],
-
-       [[-0.0086573 , -0.03461188, -0.07018693, ...,         nan,
-                 nan,         nan],
-        [ 0.53457776,  0.6964805 ,  0.9663586 , ...,         nan,
-                 nan,         nan]]], shape=(7, 2, 250))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>imbalance</span></div><div class='xr-var-dims'>(source_id, experiment_id, year)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>-0.04953 -0.777 0.4191 ... nan nan</div><input id='attrs-54337159-40b8-4ce2-bd17-4b13fe02819e' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-54337159-40b8-4ce2-bd17-4b13fe02819e' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-ffd5fc29-1041-4904-bc06-97593f597bfd' class='xr-var-data-in' type='checkbox'><label for='data-ffd5fc29-1041-4904-bc06-97593f597bfd' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>cell_measures</span></dt><dd>area: areacella</dd><dt><span>cell_methods</span></dt><dd>area: time: mean</dd><dt><span>frequency</span></dt><dd>mon</dd><dt><span>mipTable</span></dt><dd>Amon</dd><dt><span>prov</span></dt><dd>Amon ((isd.003))</dd><dt><span>realm</span></dt><dd>atmos</dd><dt><span>time</span></dt><dd>time</dd><dt><span>time_label</span></dt><dd>time-mean</dd><dt><span>time_title</span></dt><dd>Temporal mean</dd><dt><span>axis</span></dt><dd>Y</dd><dt><span>bounds</span></dt><dd>lat_bnds</dd><dt><span>valid_max</span></dt><dd>90.0</dd><dt><span>valid_min</span></dt><dd>-90.0</dd><dt><span>id</span></dt><dd>rlut</dd><dt><span>long_name</span></dt><dd>Global Mean Radiative Imbalance</dd><dt><span>out_name</span></dt><dd>rlut</dd><dt><span>positive</span></dt><dd>up</dd><dt><span>variable_id</span></dt><dd>rlut</dd><dt><span>units</span></dt><dd>W m$^{-2}$</dd></dl></div><div class='xr-var-data'><pre>array([[[-0.04953143, -0.77701077,  0.41913172, ...,         nan,
-                 nan,         nan],
-        [ 4.02604967,  3.35542682,  3.57872343, ...,         nan,
-                 nan,         nan]],
-
-       [[ 0.12200747, -0.16419291, -0.018885  , ...,         nan,
-                 nan,         nan],
-        [ 3.16992385,  2.79513042,  2.60900003, ...,         nan,
-                 nan,         nan]],
-
-       [[ 0.36922609,  0.21314474,  0.06571119, ...,         nan,
-                 nan,         nan],
-        [ 3.39890584,  2.55774641,  2.24246484, ...,         nan,
-                 nan,         nan]],
+       [[100.66435273, 100.51116956, 100.89353578, ...,          nan,
+                  nan,          nan],
+        [100.60859904, 100.53582333, 100.60002885, ...,          nan,
+                  nan,          nan]],
 
        ...,
 
-       [[-0.09103078, -0.30020589, -0.13374776, ...,         nan,
-                 nan,         nan],
-        [ 3.90767985,  2.61028605,  1.8199647 , ...,         nan,
-                 nan,         nan]],
+       [[102.75021362, 103.10280609, 102.87644196, ...,          nan,
+                  nan,          nan],
+        [100.99295807, 101.50688934, 101.97058105, ...,          nan,
+                  nan,          nan]],
 
-       [[ 0.05491239,  0.28466133, -0.20750343, ...,  0.11830477,
-         -0.1641636 ,  0.02286943],
-        [ 2.84889607,  2.16866012,  2.01363648, ..., -0.22945657,
-          0.64003458,  0.92900159]],
+       [[108.8646907 , 108.49889761, 108.90849884, ..., 108.70599882,
+         108.96811199, 108.72818105],
+        [108.12545905, 108.27118498, 107.91076284, ..., 107.34994386,
+         107.12170546, 107.09244583]],
 
-       [[-0.41629225, -0.16471851, -0.34318069, ...,         nan,
-                 nan,         nan],
-        [ 2.99631382,  2.48143489,  2.49059289, ...,         nan,
-                 nan,         nan]]], shape=(7, 2, 250))</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-ede68482-c1fa-459c-b1c1-ba71f7ea0cf4' class='xr-section-summary-in' type='checkbox' /><label for='section-ede68482-c1fa-459c-b1c1-ba71f7ea0cf4' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(55)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>Conventions</span></dt><dd>CF-1.7 CMIP-6.2</dd><dt><span>activity_id</span></dt><dd>CMIP</dd><dt><span>branch_method</span></dt><dd>standard</dd><dt><span>branch_time_in_child</span></dt><dd>0.0</dd><dt><span>branch_time_in_parent</span></dt><dd>48545.0</dd><dt><span>case_id</span></dt><dd>3</dd><dt><span>cesm_casename</span></dt><dd>b.e21.B1850.f09_g17.CMIP6-piControl.001</dd><dt><span>contact</span></dt><dd>cesm_cmip6@ucar.edu</dd><dt><span>creation_date</span></dt><dd>2019-01-20T22:57:07Z</dd><dt><span>data_specs_version</span></dt><dd>01.00.29</dd><dt><span>experiment</span></dt><dd>pre-industrial control</dd><dt><span>experiment_id</span></dt><dd>piControl</dd><dt><span>external_variables</span></dt><dd>areacella</dd><dt><span>forcing_index</span></dt><dd>1</dd><dt><span>frequency</span></dt><dd>mon</dd><dt><span>further_info_url</span></dt><dd>https://furtherinfo.es-doc.org/CMIP6.NCAR.CESM2.piControl.none.r1i1p1f1</dd><dt><span>grid</span></dt><dd>native 0.9x1.25 finite volume grid (192x288 latxlon)</dd><dt><span>grid_label</span></dt><dd>gn</dd><dt><span>history</span></dt><dd>2019-03-29T13:19:08Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.
+       [[ 98.00645259,  97.99298826,  98.13119018, ...,          nan,
+                  nan,          nan],
+        [ 96.58950119,  96.63950599,  96.21623569, ...,          nan,
+                  nan,          nan]]], shape=(7, 2, 250))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>tas</span></div><div class='xr-var-dims'>(source_id, experiment_id, year)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>287.0 287.1 287.0 ... nan nan nan</div><input id='attrs-43d0d3eb-1f04-44c8-8b17-138e96f388f3' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-43d0d3eb-1f04-44c8-8b17-138e96f388f3' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-f82a58f6-591f-47fa-ac16-d49db31f4ea1' class='xr-var-data-in' type='checkbox'><label for='data-f82a58f6-591f-47fa-ac16-d49db31f4ea1' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>cell_measures</span></dt><dd>area: areacella</dd><dt><span>cell_methods</span></dt><dd>area: time: mean</dd><dt><span>comment</span></dt><dd>near-surface (usually, 2 meter) air temperature</dd><dt><span>description</span></dt><dd>near-surface (usually, 2 meter) air temperature</dd><dt><span>frequency</span></dt><dd>mon</dd><dt><span>id</span></dt><dd>tas</dd><dt><span>long_name</span></dt><dd>Near-Surface Air Temperature</dd><dt><span>mipTable</span></dt><dd>Amon</dd><dt><span>out_name</span></dt><dd>tas</dd><dt><span>prov</span></dt><dd>Amon ((isd.003))</dd><dt><span>realm</span></dt><dd>atmos</dd><dt><span>time</span></dt><dd>time</dd><dt><span>time_label</span></dt><dd>time-mean</dd><dt><span>time_title</span></dt><dd>Temporal mean</dd><dt><span>variable_id</span></dt><dd>tas</dd><dt><span>axis</span></dt><dd>Y</dd><dt><span>bounds</span></dt><dd>lat_bnds</dd><dt><span>valid_max</span></dt><dd>90.0</dd><dt><span>valid_min</span></dt><dd>-90.0</dd></dl></div><div class='xr-var-data'><pre>array([[[286.9850739 , 287.06653368, 286.98444303, ...,          nan,
+                  nan,          nan],
+        [287.48014449, 287.7394101 , 288.01731092, ...,          nan,
+                  nan,          nan]],
+
+       [[286.9343543 , 286.9199378 , 286.92800874, ...,          nan,
+                  nan,          nan],
+        [287.47643137, 287.64304425, 287.92338648, ...,          nan,
+                  nan,          nan]],
+
+       [[287.23218778, 287.35340132, 287.36071829, ...,          nan,
+                  nan,          nan],
+        [287.82533396, 288.24506914, 288.49300187, ...,          nan,
+                  nan,          nan]],
+
+       ...,
+
+       [[286.09158325, 286.10717773, 286.03372192, ...,          nan,
+                  nan,          nan],
+        [286.59127808, 287.17434692, 287.36090088, ...,          nan,
+                  nan,          nan]],
+
+       [[288.31629875, 288.45178258, 288.4777738 , ..., 288.45273041,
+         288.37086858, 288.48120669],
+        [288.8184018 , 289.08524988, 289.31636523, ..., 290.57012689,
+         290.34771036, 290.18482772]],
+
+       [[286.90136665, 286.87541207, 286.83983702, ...,          nan,
+                  nan,          nan],
+        [287.44460171, 287.60650445, 287.87638255, ...,          nan,
+                  nan,          nan]]], shape=(7, 2, 250))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>rsdt</span></div><div class='xr-var-dims'>(source_id, experiment_id, year)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>340.3 340.3 340.3 ... nan nan nan</div><input id='attrs-33d8b947-8fc6-422a-acdc-ecf8c7ccb0e9' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-33d8b947-8fc6-422a-acdc-ecf8c7ccb0e9' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-68943a5b-6e27-4b1a-a455-74f124a3e730' class='xr-var-data-in' type='checkbox'><label for='data-68943a5b-6e27-4b1a-a455-74f124a3e730' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>cell_measures</span></dt><dd>area: areacella</dd><dt><span>cell_methods</span></dt><dd>area: time: mean</dd><dt><span>comment</span></dt><dd>at the top of the atmosphere</dd><dt><span>description</span></dt><dd>at the top of the atmosphere</dd><dt><span>frequency</span></dt><dd>mon</dd><dt><span>id</span></dt><dd>rsdt</dd><dt><span>long_name</span></dt><dd>TOA Incident Shortwave Radiation</dd><dt><span>mipTable</span></dt><dd>Amon</dd><dt><span>out_name</span></dt><dd>rsdt</dd><dt><span>positive</span></dt><dd>down</dd><dt><span>prov</span></dt><dd>Amon ((isd.003))</dd><dt><span>realm</span></dt><dd>atmos</dd><dt><span>time</span></dt><dd>time</dd><dt><span>time_label</span></dt><dd>time-mean</dd><dt><span>time_title</span></dt><dd>Temporal mean</dd><dt><span>variable_id</span></dt><dd>rsdt</dd><dt><span>axis</span></dt><dd>Y</dd><dt><span>bounds</span></dt><dd>lat_bnds</dd><dt><span>valid_max</span></dt><dd>90.0</dd><dt><span>valid_min</span></dt><dd>-90.0</dd></dl></div><div class='xr-var-data'><pre>array([[[340.25427344, 340.25427344, 340.25427344, ...,          nan,
+                  nan,          nan],
+        [340.25427344, 340.25427344, 340.25427344, ...,          nan,
+                  nan,          nan]],
+
+       [[340.31299703, 340.31299703, 340.31299703, ...,          nan,
+                  nan,          nan],
+        [340.31299573, 340.31299573, 340.31299573, ...,          nan,
+                  nan,          nan]],
+
+       [[340.31299573, 340.31299573, 340.31299573, ...,          nan,
+                  nan,          nan],
+        [340.31299573, 340.31299573, 340.31299573, ...,          nan,
+                  nan,          nan]],
+
+       ...,
+
+       [[341.65176392, 341.65176392, 341.66079712, ...,          nan,
+                  nan,          nan],
+        [341.65176392, 341.65176392, 341.66079712, ...,          nan,
+                  nan,          nan]],
+
+       [[340.22406601, 340.24657384, 340.24656962, ..., 340.24657516,
+         340.2240696 , 340.24657389],
+        [340.22406187, 340.24658263, 340.24657275, ..., 340.2465728 ,
+         340.22406728, 340.24657341]],
+
+       [[340.254947  , 340.254947  , 340.2640629 , ...,          nan,
+                  nan,          nan],
+        [340.254947  , 340.254947  , 340.2640629 , ...,          nan,
+                  nan,          nan]]], shape=(7, 2, 250))</pre></div></li><li class='xr-var-item'><div class='xr-var-name'><span>rlut</span></div><div class='xr-var-dims'>(source_id, experiment_id, year)</div><div class='xr-var-dtype'>float64</div><div class='xr-var-preview xr-preview'>240.2 240.5 240.1 ... nan nan nan</div><input id='attrs-bc0a1a08-da96-4ee7-9f0d-013b9801f41c' class='xr-var-attrs-in' type='checkbox' ><label for='attrs-bc0a1a08-da96-4ee7-9f0d-013b9801f41c' title='Show/Hide attributes'><svg class='icon xr-icon-file-text2'><use xlink:href='#icon-file-text2'></use></svg></label><input id='data-2ebd35a1-0d37-46fd-b43a-d78b9b039549' class='xr-var-data-in' type='checkbox'><label for='data-2ebd35a1-0d37-46fd-b43a-d78b9b039549' title='Show/Hide data repr'><svg class='icon xr-icon-database'><use xlink:href='#icon-database'></use></svg></label><div class='xr-var-attrs'><dl class='xr-attrs'><dt><span>cell_measures</span></dt><dd>area: areacella</dd><dt><span>cell_methods</span></dt><dd>area: time: mean</dd><dt><span>comment</span></dt><dd>at the top of the atmosphere (to be compared with satellite measurements)</dd><dt><span>description</span></dt><dd>at the top of the atmosphere (to be compared with satellite measurements)</dd><dt><span>frequency</span></dt><dd>mon</dd><dt><span>id</span></dt><dd>rlut</dd><dt><span>long_name</span></dt><dd>TOA Outgoing Longwave Radiation</dd><dt><span>mipTable</span></dt><dd>Amon</dd><dt><span>out_name</span></dt><dd>rlut</dd><dt><span>positive</span></dt><dd>up</dd><dt><span>prov</span></dt><dd>Amon ((isd.003))</dd><dt><span>realm</span></dt><dd>atmos</dd><dt><span>time</span></dt><dd>time</dd><dt><span>time_label</span></dt><dd>time-mean</dd><dt><span>time_title</span></dt><dd>Temporal mean</dd><dt><span>variable_id</span></dt><dd>rlut</dd><dt><span>axis</span></dt><dd>Y</dd><dt><span>bounds</span></dt><dd>lat_bnds</dd><dt><span>valid_max</span></dt><dd>90.0</dd><dt><span>valid_min</span></dt><dd>-90.0</dd></dl></div><div class='xr-var-data'><pre>array([[[240.191604  , 240.48018287, 240.14496437, ...,          nan,
+                  nan,          nan],
+        [237.65958533, 238.36057267, 238.90966217, ...,          nan,
+                  nan,          nan]],
+
+       [[238.63641591, 238.79870786, 238.71907378, ...,          nan,
+                  nan,          nan],
+        [235.99094115, 236.40002371, 236.7402137 , ...,          nan,
+                  nan,          nan]],
+
+       [[239.20591515, 239.51517967, 239.280247  , ...,          nan,
+                  nan,          nan],
+        [236.23198909, 237.14592423, 237.39700028, ...,          nan,
+                  nan,          nan]],
+
+       ...,
+
+       [[238.27838135, 238.13496399, 238.2039032 , ...,          nan,
+                  nan,          nan],
+        [236.03692627, 236.82038879, 237.15605164, ...,          nan,
+                  nan,          nan]],
+
+       [[230.1649978 , 230.32354978, 230.40610909, ..., 230.28280645,
+         230.28065609, 230.35605828],
+        [228.11024163, 228.6672724 , 229.18270831, ..., 231.98662039,
+         231.32286213, 231.08566087]],
+
+       [[241.70191145, 241.46380205, 241.5131782 , ...,          nan,
+                  nan,          nan],
+        [239.70625678, 240.17113091, 240.5943591 , ...,          nan,
+                  nan,          nan]]], shape=(7, 2, 250))</pre></div></li></ul></div></li><li class='xr-section-item'><input id='section-cbfea1fc-7941-47b7-9b22-c5031234affe' class='xr-section-summary-in' type='checkbox' /><label for='section-cbfea1fc-7941-47b7-9b22-c5031234affe' class='xr-section-summary' title='Expand/collapse section'>Attributes: <span>(55)</span></label><div class='xr-section-inline-details'></div><div class='xr-section-details'><dl class='xr-attrs'><dt><span>Conventions</span></dt><dd>CF-1.7 CMIP-6.2</dd><dt><span>activity_id</span></dt><dd>CMIP</dd><dt><span>branch_method</span></dt><dd>standard</dd><dt><span>branch_time_in_child</span></dt><dd>0.0</dd><dt><span>branch_time_in_parent</span></dt><dd>48545.0</dd><dt><span>case_id</span></dt><dd>3</dd><dt><span>cesm_casename</span></dt><dd>b.e21.B1850.f09_g17.CMIP6-piControl.001</dd><dt><span>contact</span></dt><dd>cesm_cmip6@ucar.edu</dd><dt><span>creation_date</span></dt><dd>2019-01-20T22:57:07Z</dd><dt><span>data_specs_version</span></dt><dd>01.00.29</dd><dt><span>experiment</span></dt><dd>pre-industrial control</dd><dt><span>experiment_id</span></dt><dd>piControl</dd><dt><span>external_variables</span></dt><dd>areacella</dd><dt><span>forcing_index</span></dt><dd>1</dd><dt><span>frequency</span></dt><dd>mon</dd><dt><span>further_info_url</span></dt><dd>https://furtherinfo.es-doc.org/CMIP6.NCAR.CESM2.piControl.none.r1i1p1f1</dd><dt><span>grid</span></dt><dd>native 0.9x1.25 finite volume grid (192x288 latxlon)</dd><dt><span>grid_label</span></dt><dd>gn</dd><dt><span>history</span></dt><dd>2019-03-29T13:19:08Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.
 2019-03-29T13:42:50Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.
 2019-03-29T14:06:08Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.
 2019-03-29T14:25:59Z ; CMOR rewrote data to be consistent with CMIP6, CF-1.7 CMIP-6.2 and CF standards.
