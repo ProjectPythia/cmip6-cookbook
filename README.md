@@ -40,6 +40,18 @@ There are currently four examples of using this data to
 - Plot changes in precipitation intensity under the SSP585 scenario
 - Calculate changes in ocean heat uptake after regridding with xESMF
 
+## Related CMIP6 and Cloud Data Access Cookbooks
+
+For additional and newer examples of accessing and analyzing CMIP6 and climate model archives across the [Project Pythia Cookbook Gallery](https://cookbooks.projectpythia.org/), see:
+
+- [OSDF Cookbook: CMIP6 Global Mean Surface Temperature](https://projectpythia.org/osdf-cookbook/notebooks/cmip6-gmst/) — accesses CMIP6 data via an `intake-esm` catalog hosted on NCAR's Geoscience Data Exchange (GDEX).
+- [ESGF Cookbook](https://projectpythia.org/esgf-cookbook/) — demonstrates querying CMIP6 archives via the Earth System Grid Federation (note: some chapters may be intermittently affected by upstream ESGF API transitions).
+- [Intake Cookbook](https://projectpythia.org/intake-cookbook/) — catalog-driven cloud data access workflows using Intake and `intake-esm`.
+- [GDEX Cookbook](https://projectpythia.org/gdex-cookbook/) — working with climate datasets hosted on NCAR's Geoscience Data Exchange.
+- [CESM-LENS on AWS Cookbook](https://projectpythia.org/cesm-lens-aws-cookbook/) — large-ensemble climate model analysis on cloud object storage.
+- [Kerchunk Cookbook](https://projectpythia.org/kerchunk-cookbook/) — cloud-optimized virtual access to archival NetCDF/HDF5 datasets.
+- [Radiative Feedback Cookbook (in development)](https://github.com/ProjectPythia/radiative-feedback-cookbook) — CMIP6 radiative feedback and climate sensitivity workflows.
+
 ## Running the Notebooks
 You can either run the notebook using [Binder](https://binder.projectpythia.org) or on your local machine.
 
